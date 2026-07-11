@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مُستخلص — خلاصة كتاب كل يوم</title>
+<meta name="description" content="كل يوم كتاب أجنبي في الأمن السيبراني، الذكاء الاصطناعي، تطوير الذات، والشركات الناشئة — مستخلص بثلاث خطوات جاهزة للنشر.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="site-head">
+  <div class="wrap">
+    <div class="brand">
+      <span class="brand-mark">مُ</span>
+      <div class="brand-text">
+        <h1>مُستخلص</h1>
+        <p class="tagline">كتاب أجنبي كل يوم… مستخلص بثلاث خطوات جاهزة للنشر</p>
+      </div>
+    </div>
+    <p class="head-note">أمن سيبراني · ذكاء اصطناعي · تطوير ذات · شركات ناشئة</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <nav class="filters" id="filters" aria-label="تصنيف الكتب">
+    <button class="chip is-active" data-filter="all">الكل</button>
+    <button class="chip" data-filter="cyber">أمن سيبراني</button>
+    <button class="chip" data-filter="ai">ذكاء اصطناعي</button>
+    <button class="chip" data-filter="motivation">تحفيز</button>
+    <button class="chip" data-filter="selfdev">تطوير ذات</button>
+    <button class="chip" data-filter="startup">شركات ناشئة</button>
+  </nav>
+
+  <section class="shelf" id="shelf" aria-live="polite">
+    <!-- بطاقات الكتب تُبنى هنا بواسطة script.js -->
+  </section>
+
+</main>
+
+<div class="dossier-overlay" id="overlay" hidden>
+  <div class="dossier" role="dialog" aria-modal="true" aria-labelledby="dossier-title">
+    <button class="dossier-close" id="dossierClose" aria-label="إغلاق">✕</button>
+
+    <header class="dossier-head" id="dossierHead">
+      <span class="dossier-cover" id="dCover">📘</span>
+      <div>
+        <p class="dossier-eyebrow" id="dEyebrow">TITLE</p>
+        <h2 id="dossier-title">—</h2>
+        <p class="dossier-author" id="dAuthor">—</p>
+      </div>
+    </header>
+
+    <section class="dossier-section">
+      <h3><span class="tab-num">01</span> النقاط الرئيسية</h3>
+      <ol class="points" id="dPoints"></ol>
+    </section>
+
+    <section class="dossier-section" id="dStoriesSection">
+      <h3><span class="tab-num">02</span> القصص والأحداث</h3>
+      <ul class="stories" id="dStories"></ul>
+    </section>
+
+    <section class="dossier-section">
+      <h3><span class="tab-num">03</span> سناب جاهز للنشر</h3>
+      <div class="snap-row" id="dSnaps"></div>
+    </section>
+
+  </div>
+</div>
+
+<footer class="site-foot">
+  <p class="wrap">مُستخلص · دفتر يومي لاستخلاص أفكار الكتب — <span id="bookCount">0</span> كتاب حتى الآن</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
